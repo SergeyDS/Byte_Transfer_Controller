@@ -1,0 +1,24 @@
+# Qt
+*.pro.user
+*.pro.user.*
+*.autosave
+build-*/
+*.build/
+Debug/
+Release/
+
+# Compiled files
+*.o
+*.obj
+*.dll
+*.so
+*.a
+
+# MOC
+moc_*
+ui_*
+qrc_*
+
+# OS
+.DS_Store
+Thumbs.db
